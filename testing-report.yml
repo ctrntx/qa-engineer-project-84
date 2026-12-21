@@ -7,7 +7,7 @@
   status: pass
 - summary: |
     Успешный поиск товара по ключевому слову
-  status: pass
+  status: fail
 - summary: |
     Поиск товара по несуществующему запросу
   status: pass
@@ -40,13 +40,13 @@
   status: fail
 - summary: |
     Успешная фильтрация товаров по производителю
-  status: pass
+  status: fail
 - summary: |
     Успешная фильтрация товаров по диапазону цен
-  status: pass
+  status: fail
 - summary: |
     Успешная фильтрация товаров по наличию
-  status: pass
+  status: fail
 - summary: |
     Навигация по страницам каталога
   status: pass
