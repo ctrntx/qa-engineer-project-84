@@ -58,7 +58,7 @@
   status: pass
 - summary: |
     Добавление нескольких разных товаров в корзину
-  status: pass
+  status: fail
 - summary: |
     Полная очистка корзины с несколькими товарами
   status: pass
