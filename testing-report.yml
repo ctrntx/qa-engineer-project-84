@@ -67,4 +67,4 @@
   status: pass
 - summary: |
     Проверка корректности сетевых запросов при работе с каталогом и корзиной через DevTools
-  status: pass
+  status: fail
